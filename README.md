@@ -6,7 +6,7 @@ A small panel in my desktop's top bar that starts and stops the AI models I run 
 
 ## Why I built it
 
-I run several local models (chat models through llama.cpp, image models through ComfyUI) plus a Discord bot on one laptop with 52 GB of shared GPU memory. Before this, I had to remember which systemd service ran which model, check memory by hand, and guess whether two models would fit at once. Now it's one click, and the panel tells me if something won't fit.
+I run several local models (chat models through llama.cpp, image models through ComfyUI) plus a Discord bot on one laptop with 52 GB of shared GPU memory. Before this, I had to remember which systemd service ran which model, check memory by hand, and guess whether two models would fit at once. I built this with an AI coding assistant: I decided what it needed to show and how it should behave, and tested it daily. Now it's one click, and the panel tells me if something won't fit.
 
 ## What it does
 
@@ -41,3 +41,7 @@ To test the script by itself:
 ./models.sh start 9b
 ./models.sh stop 9b
 ```
+
+---
+
+Built with help from an AI coding assistant.
