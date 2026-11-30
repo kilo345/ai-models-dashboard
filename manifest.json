@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "p.aimodels",
+  "name": "AI Models",
+  "version": "1.0.0",
+  "author": "p",
+  "description": "Start and stop local AI models; shows which ones are running",
+  "kinds": ["bar-widget"],
+  "entryPoints": {"barWidget": "Panel.qml"},
+  "barWidget": {
+    "displayName": "AI Models",
+    "description": "Running local models as short labels, with a start/stop dropdown",
+    "category": "System",
+    "allowMultiple": false
+  }
+}
